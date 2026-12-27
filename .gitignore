@@ -1,0 +1,15 @@
+.nsh/
+.tools/
+target/
+*.toml
+*.log
+
+# Local connection details and portable releases
+connection.json
+connection.json.tmp
+*.exe
+*.dll
+*.sys
+*.zip
+.env
+.env.*

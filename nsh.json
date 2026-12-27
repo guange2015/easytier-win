@@ -1,0 +1,18 @@
+{
+  "name": "EasyTier",
+  "id": "local.easytier.win",
+  "version": "0.1.3",
+  "build": 4,
+  "icon": "assets/icon.svg",
+  "appearance": "light",
+  "singleInstance": true,
+  "capabilities": {
+    "windows": { "kinds": ["normal"], "max": 1 },
+    "application": true,
+    "process": {
+      "execute": ["easytier-cli.exe", "easytier-core.exe"],
+      "env": ["WINDIR", "SystemDrive", "ProgramData"]
+    },
+    "fs": { "read": ["${dataDir}"], "write": ["${dataDir}"] }
+  }
+}
