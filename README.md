@@ -2,6 +2,8 @@
 
 Windows x64 便携版。已包含 EasyTier 2.7.2 内核、CLI 和 Wintun 0.14.1，无需另装 EasyTier、NSH 或 Node.js。
 
+![EasyTier Win 已连接时的本机网络状态和对等节点列表](docs/easytier-connected.webp)
+
 ## 运行
 
 1. 将 ZIP 完整解压到可信、可写的文件夹。保留 `EasyTier.exe` 和旁边的 `nsh` 目录，程序从 `nsh\assets\runtime` 运行随包内核和 CLI。
